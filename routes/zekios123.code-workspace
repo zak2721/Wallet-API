@@ -1,0 +1,20 @@
+{
+	"folders": [
+		{
+			"path": "../../../zekios123"
+		},
+		{
+			"path": "../config"
+		},
+		{
+			"path": "../controllers"
+		},
+		{
+			"path": "../middleware"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {}
+}
